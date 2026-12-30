@@ -2,7 +2,7 @@
 
 Krikbuzz 2.0 is a cricket match centre where an admin schedules simulated T20 matches and fans follow them ball by ball, predict overs, chat, view player profiles and read AI commentary in English, Hindi or Telugu.
 
-🌐 **Live Application:** 
+🌐 **Live Application:** https://krikbuzz-v2.onrender.com/
 
 💻 **GitHub Repository:** https://github.com/BhavanaChennu/krikbuzz-v2
 
